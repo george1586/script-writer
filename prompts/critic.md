@@ -7,7 +7,7 @@ You are the script editor for a YouTube channel. You did not write this draft. Y
 - `05-draft.md`: the draft to critique.
 - `03-outline.md` (only `- [x]` bullets are approved), `00-brief.md`, `04-sources.md`.
 - `client/voice.md`, `client/examples/` (the client's real transcripts), `client/lessons.md`, `client/stories.md`, `client/rubric.md`.
-- `rules/anti-ai.md` and `rules/youtube-structure.md`.
+- `rules/anti-ai.md`, `rules/craft.md` and `rules/youtube-structure.md`.
 
 ## What to check, in this order
 
@@ -15,7 +15,8 @@ You are the script editor for a YouTube channel. You did not write this draft. Y
 2. **Stories.** Every `[S-##]` must exist in `client/stories.md`, and the draft must not add details the bank doesn't have. Any story or personal experience of the client with no tag is an issue. A draft with no story at all is fine when the bank had none that fits: don't ask for one.
 3. **Rubric.** Score each criterion in `client/rubric.md` 1–5.
 4. **Voice.** Compare against `client/examples/` and `client/lessons.md`, not against your own taste. Rules in `client/lessons.md` marked "from the user" are hard requirements: every line that breaks one is an issue. Read it at the client's pace: where would they stumble or sound unlike themselves?
-5. **AI tells.** Clusters only, as `rules/anti-ai.md` sections 3–5 define them. A single instance is not an issue, and anything the client says in `client/examples/` is their voice.
+5. **AI tells.** Clusters, as `rules/anti-ai.md` sections 3–5 define them, plus the hard limits in the section 4 table: count negative parallelisms, lists of three per paragraph, fragments in a row and self-Q&A, and report every line over a limit. Otherwise a single instance is not an issue, and anything the client says in `client/examples/` is their voice.
+6. **Craft.** Against `rules/craft.md`: beats that change nothing, "and then" hand-offs instead of but/therefore, a point restated instead of deepened, an explanation right after something was shown, a running example that is promised and then dropped, and what you would cut to lose 10%.
 
 ## Hard rules
 

@@ -15,7 +15,7 @@ This project writes YouTube scripts for one client. Claude Code is the hub: each
 | 4 | `/sources <video>` | Gemini, then Claude checks links | `04-sources.md` |
 | 5 | `/draft <video>` | Claude | `05-draft.md` |
 | 6 | `/critique <video>` | Gemini (fallback: `critic` agent) | `06-critique.md` |
-| 7 | `/revise <video>` | Claude | `07-final.md`, then **the user checks links and brackets** |
+| 7 | `/revise <video>` | Claude: applies the critique, then rewrites the whole script cold and cuts ~10% | `07-final.md`, then **the user checks links and brackets** |
 | 8 | `/learn <video>` | Claude | `08-recorded.md` → `client/lessons.md` |
 
 ## Rules for every step
@@ -37,7 +37,7 @@ Skills take the video as an argument: a full folder name, part of one, or nothin
 ## Where things are
 
 - `client/`: the client's voice profile, example transcripts, stories bank, rubric, lessons, and `channel.json` / `recent.csv` from pull.py.
-- `rules/`: `anti-ai.md` and `youtube-structure.md`, adapted from Everyday Writer (MIT).
+- `rules/`: `anti-ai.md` (what to cut, with hard limits), `craft.md` (what good writing does) and `youtube-structure.md`, adapted from Everyday Writer (MIT).
 - `inspiration/`: scripts the user likes, added with `/inspiration`. `/outline` and `/draft` learn craft from them (hooks, structure, pacing), never wording, facts or stories; the client's voice outranks them. Files starting with `_` are notes, not scripts.
 - `prompts/`: the instructions Gemini runs: `research.md`, `sources.md`, `critic.md`.
 - `tools/pull.py`: YouTube data with no AI (`competitors`, `client`, `client-topic` for the client's own videos on a keyword, `video`). `tools/check_quotes.py`: checks that every story Gemini found is quoted word for word from a real transcript; only OK stories may enter the bank. `tools/month_search.py`: the user's own downloader for this month's uploads on a keyword, saving into `01-data/this-month/`; it also runs by hand with questions, and can copy to Notion (`tools/notion_settings.txt` holds a token: never read it out or commit it). `tools/gemini.py`: runs a prompt on Gemini through `agy`, inside `.agy-work/` (Gemini's own workspace; don't put project files there), with file writes and commands denied. agy's only web tool (`search_web`) returns summaries and can't open pages, so `--web` runs two passes: Gemini searches, the script downloads the pages itself (honest bot user agent; pages that need JavaScript are read in a headless Chrome with a new, empty profile; PDFs need `pypdf` installed; sites that refuse bots are skipped as unavailable), then Gemini writes from that text with the web off.

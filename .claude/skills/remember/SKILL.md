@@ -15,6 +15,7 @@ Save it in project files, not only in your own memory: Gemini reads the project 
 | How the scripts should sound or what they must or mustn't contain: words, tone, openings, endings, jokes, topics ("never say 'guys'", "always end with a question") | `client/lessons.md`, as a rule **from the user** | outline, draft, revise, critic |
 | Hooks, structure, script format, `[ON SCREEN]` notes, CTA placement, as a general habit | `rules/youtube-structure.md`, in the matching section | outline, draft, revise, critic |
 | Something that sounds AI-written, to cut in general | `rules/anti-ai.md`, section 3 (words) or 4 (patterns) | draft, revise, critic |
+| General writing craft, not specific to this client: pacing, cutting, examples, clarity, transitions | `rules/craft.md`, in the matching section | outline, draft, revise, critic |
 | What a good script is, how strictly it's scored, when it's READY | `client/rubric.md` | draft, critic |
 | How the critic works: what it checks, how many issues, tone, output | `prompts/critic.md` | critic |
 | How research is done or what it reports | `prompts/research.md` | research |

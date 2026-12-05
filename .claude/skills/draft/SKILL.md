@@ -8,7 +8,7 @@ argument-hint: <video folder>
 
 **Read everything below in full, in this order.** The examples are the most important input, so don't skim them.
 
-1. `rules/anti-ai.md`, `rules/youtube-structure.md`, then the scripts in `inspiration/` (skip files starting with `_`): the ones named on the brief's **Inspiration** line, or, if it's still in brackets, all of them (more than five: the ones whose "Good for" fits). Learn what their "What I like" notes and breakdowns point to (the user's "My breakdown" outranks Claude's), or where a file has neither, what you judge works in it: how the hook works, the structure, pacing, transitions, how ideas are explained.
+1. `rules/anti-ai.md`, `rules/craft.md`, `rules/youtube-structure.md`, then the scripts in `inspiration/` (skip files starting with `_`): the ones named on the brief's **Inspiration** line, or, if it's still in brackets, all of them (more than five: the ones whose "Good for" fits). Learn what their "What I like" notes and breakdowns point to (the user's "My breakdown" outranks Claude's), or where a file has neither, what you judge works in it: how the hook works, the structure, pacing, transitions, how ideas are explained.
 2. `client/voice.md`. It must say `Completed: Yes`; if not, stop and suggest `/build-voice`.
 3. Every transcript in `client/examples/`, then `client/lessons.md`, `client/rubric.md`, `client/stories.md`
 4. From the video folder: `00-brief.md`, `02-research.md`, `03-outline.md` (**only `- [x]` bullets are approved**), `04-sources.md`.
@@ -21,8 +21,9 @@ argument-hint: <video folder>
 - **Stories:** only from the bank, tagged `[S-##]`, details unchanged (you may shorten). If no bank story fits, write the section without one: no `[CLIENT STORY]` gap. Never make up a story or an experience for the client instead (no "when I was a student I..." unless it's in the bank).
 - **Voice:** sound like `client/examples/`, apply every lesson, and use the catchphrases at the client's frequency, never more.
 - **Inspiration:** borrow techniques, not words. No sentence, phrase, joke or distinctive line from `inspiration/` may appear copied or closely paraphrased, and their facts and stories don't count as sources. Where the client's voice and an inspiration script pull different ways, the client wins.
-- **Length:** target minutes × wpm from `client/voice.md`, within ±10%.
-- Before saving, go through the four questions in `rules/anti-ai.md` section 7 privately and revise. Don't include those answers.
+- **Craft:** before writing, answer the takeaway question in `rules/craft.md` section 8 for yourself. Every section must change something for the viewer (section 1) and hand off to the next with a but/therefore (section 2). If the outline sets up a running example, it comes back in every step.
+- **Length:** target minutes × wpm from `client/voice.md`. Aim for the top of the ±10% window (about target +8%): `/revise` cuts roughly 10% and should land on target.
+- **Three passes, privately:** write the whole draft without stopping to judge it; then answer the five questions in `rules/anti-ai.md` section 7 and do its counts against the section 4 limits; then revise against your own answers. Don't include those answers in the file.
 
 After the script, add a line with `---` and then **Writer notes**: word count and estimated minutes, any reordering compared with the outline, every open `[bracket]`, the lessons you applied, and which inspiration scripts you drew on and for what.
 

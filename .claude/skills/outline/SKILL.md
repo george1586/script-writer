@@ -6,7 +6,7 @@ argument-hint: <video folder>
 
 # /outline: the plan the user approves
 
-Read: `00-brief.md`, `02-research.md`, `rules/youtube-structure.md`, `client/voice.md`, `client/stories.md`, `client/lessons.md`. If `02-research.md` is missing, stop and suggest `/research`.
+Read: `00-brief.md`, `02-research.md`, `rules/youtube-structure.md`, `rules/craft.md`, `client/voice.md`, `client/stories.md`, `client/lessons.md`. If `02-research.md` is missing, stop and suggest `/research`.
 
 Also read the scripts in `inspiration/` (skip files starting with `_`): the ones named on the brief's **Inspiration** line, or, if it's still in brackets, all of them (if there are more than five, the ones whose "Good for" fits this video). Where a file has the user's "What I like" note or "My breakdown", follow it first (it outranks Claude's breakdown); where it has neither, judge for yourself what works in it. Use them for hook directions, section order and pacing, and say which one an idea comes from, e.g. "(like `x.md`'s cold open)". Never take their facts, stories or wording.
 

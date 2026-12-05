@@ -39,7 +39,7 @@ Use these to re-run a single step or to go step by step.
 | `/sources study-tips` | Gemini searches for studies for the ticked bullets, Claude opens every link to check it | skim `04-sources.md` |
 | `/draft study-tips` | Claude writes `05-draft.md` in the client's voice | read it aloud |
 | `/critique study-tips` | Gemini scores it against the rubric, checks every fact tag, lists the top 5 issues | read the issues |
-| `/revise study-tips` | Claude writes `07-final.md` and a checklist | **click every source, fill every `[bracket]`**, send to the client |
+| `/revise study-tips` | Claude applies the critique, rewrites the whole script cold, cuts ~10%, writes `07-final.md` and a checklist | **click every source, fill every `[bracket]`**, send to the client |
 | `/learn study-tips <URL>` | after publishing: compares the script with what the client said and adds rules to `client/lessons.md` | check the lessons make sense |
 
 Tags in scripts: `[S3]` is source 3 in `04-sources.md`, `[S-04]` is story 4 in `client/stories.md`, and `[NEED SOURCE: ...]` or `[CLIENT STORY: ...]` mark gaps that must be filled before recording, never guessed.
@@ -55,6 +55,7 @@ To do it by hand instead, edit:
 | Doesn't sound like the client | `client/voice.md`, better transcripts in `client/examples/`, and run `/learn` after every video |
 | Sounds generic or "AI" | add the phrases to `rules/anti-ai.md` section 3 |
 | Bad structure or hooks | `rules/youtube-structure.md` |
+| Flat, padded or list-like writing | `rules/craft.md`, and the limits table in `rules/anti-ai.md` section 4 |
 | Research misses things | `prompts/research.md`, or pull more data: `tools/pull.py competitors --help` |
 | Critic too picky or too soft | `prompts/critic.md` (what it checks, max issues, output) and `client/rubric.md` (the 10 scores and when a script is READY) |
 | A rule for this client's scripts | `client/lessons.md`, as `## <date> · from the user` then `- **Rule:** ...` |
@@ -79,4 +80,4 @@ It asks which video the search is for and saves into that video's `01-data/this-
 
 ## Credits
 
-`rules/anti-ai.md` and `rules/youtube-structure.md` are adapted from [Everyday Writer](https://github.com/Deupaxx/EveryDay-Writer) by KAGUURA, MIT license (`rules/LICENSE-everyday-writer.txt`).
+`rules/anti-ai.md`, `rules/craft.md` and `rules/youtube-structure.md` are adapted from [Everyday Writer](https://github.com/Deupaxx/EveryDay-Writer) by KAGUURA, MIT license (`rules/LICENSE-everyday-writer.txt`).

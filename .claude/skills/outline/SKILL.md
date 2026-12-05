@@ -14,7 +14,7 @@ Write `03-outline.md`, starting with `<!-- written by Claude (/outline), <date> 
 
 The brief may hold nothing but a keyword. Everything it leaves in `[brackets]` is yours to propose from the research, clearly marked as a proposal for the user to accept: the viewer, the goal, 2–3 possible angles (from the research gaps, each as a `- [ ]` choice under an `## Angle` heading, with ★ on the one you recommend), the points, and a default CTA of subscribing.
 
-1. **Packaging:** idea, viewer, title promise, curiosity gap, transformation (see `rules/youtube-structure.md`).
+1. **Packaging:** core claim, idea, viewer, title promise, curiosity gap, transformation, what the viewer has already tried, and the mechanism (see `rules/youtube-structure.md`). The core claim comes first and must be a point, not a topic; propose one and mark it for the user to confirm.
 2. **Title options:** 3–5, each naming the pattern from the research it uses.
 3. **Hook directions:** 2–3 options, each described in a line or two (which belief it challenges, which gap or story it uses). Not finished hook lines: those get written in the draft.
 4. **Sections, in viewing order.** Under each section heading, every candidate point is an unticked checkbox `- [ ]`, followed by labels:

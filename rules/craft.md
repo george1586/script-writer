@@ -1,6 +1,6 @@
 # Rules: craft
 
-Adapted for spoken YouTube scripts from Everyday Writer by KAGUURA (MIT, see `LICENSE-everyday-writer.txt`): the craft rules in `core/anti-ai-rules.md` (King, Lamott, Brande), `resources/General Writing Commandments` and `Directives` (Sugarman, Yorke, Truby), the universal script standard in `skills/script-writing/craft-reference.md`, and `skills/scene-structure`.
+Adapted for spoken YouTube scripts from Everyday Writer by KAGUURA (MIT, see `LICENSE-everyday-writer.txt`): the craft rules in `core/anti-ai-rules.md` (King, Lamott, Brande), `resources/General Writing Commandments` and `Directives` (Sugarman, Yorke, Truby), the universal script standard in `skills/script-writing/craft-reference.md`, and `skills/scene-structure` and `skills/newsletter-creative/scripted-essay-reference.md`.
 
 `rules/anti-ai.md` says what to cut. This file says what good writing does. Removing tells only gets a script to neutral; these rules are what make it good. Writer, reviser and critic all use it.
 
@@ -9,6 +9,8 @@ Adapted for spoken YouTube scripts from Everyday Writer by KAGUURA (MIT, see `LI
 ## 1. Every beat changes something
 
 A beat is a paragraph or a run of lines doing one job. After every beat, the viewer should know, expect, feel, fear or want something they didn't before. If a beat changes nothing, it is dead air: cut it or rebuild it.
+
+A beat earns its place by doing at least one of these: create a question, raise the stakes, complicate the obvious answer, reveal a more specific truth, shift how the viewer feels, or make the next beat necessary. A beat that only restates what the viewer already knows goes.
 
 The test for a section: if you removed it, would the video lose something the viewer needed, or only lose length? Only length: cut it.
 

@@ -4,8 +4,11 @@ Research with Gemini, outline and script with Claude, critique with Gemini, all 
 
 ## One-time setup
 
-1. **Sign in to the Antigravity CLI (`agy`).** Google AI Pro accounts can't use Gemini CLI since June 2026; `agy` replaced it. Install it once in PowerShell with `irm https://antigravity.google/cli/install.ps1 | iex`. Then open a **new** PowerShell window and run `cd C:\Users\georg\yt-scripts\.agy-work` then `agy`. Choose the personal Google account option, sign in with the AI Pro account, and **trust the folder**. Run `/model` to see Gemini 4 Neon, then `/quit`. Check it from this folder with:
-   `.venv/Scripts/python tools/gemini.py --check`
+> **Typing commands yourself:** the commands in this README are written the way Claude Code runs them (`.venv/Scripts/python ...`). In PowerShell, write `.\.venv\Scripts\python ...` instead; in cmd, `.venv\Scripts\python ...`. Always from inside the `yt-scripts` folder. Inside Claude Code you don't type them at all: the slash commands run them.
+
+0. **Python environment** (only on a new computer, or if `.venv` is missing; never copy `.venv` between machines). In PowerShell, inside the folder: `python -m venv .venv` then `.\.venv\Scripts\python -m pip install -r requirements.txt`.
+1. **Sign in to the Antigravity CLI (`agy`).** Google AI Pro accounts can't use Gemini CLI since June 2026; `agy` replaced it. Install it once in PowerShell with `irm https://antigravity.google/cli/install.ps1 | iex`. Then open a **new** PowerShell window and run `cd C:\Users\georg\yt-scripts`, `mkdir .agy-work -Force`, `cd .agy-work`, then `agy`. Choose the personal Google account option, sign in with the AI Pro account, and **trust the folder**. Run `/model` to see Gemini 4 Neon, then `/quit`. Check it from the `yt-scripts` folder with (PowerShell):
+   `.\.venv\Scripts\python tools\gemini.py --check`
    If the model name differs from `gemini-4-neon-high`, change `MODEL` at the top of `tools/gemini.py` (`agy models` lists them).
 2. **Open Claude Code here:** `cd C:\Users\georg\yt-scripts` then `claude`.
 3. **`/build-voice https://www.youtube.com/@ClientHandle`** pulls the client's 5 most-viewed transcripts into `client/examples/` and writes `client/voice.md`. Read it, fix what's wrong, and send the client the questions at the bottom. Swap in any videos the client is prouder of.

@@ -90,7 +90,7 @@ One instance is English. A cluster is a tell. Flag clusters, not single uses, ex
 
 | Pattern | What it looks like | Limit |
 |---|---|---|
-| **Negative parallelism** | "It's not about X, it's about Y." Also: "The question isn't X. It's Y." / "Not because X, but because Y." / "No X, no Y, just Z." / "This isn't theory." | **1 per script** |
+| **Negative parallelism** | "It's not about X, it's about Y." Also: "The question isn't X. It's Y." / "Not because X, but because Y." / "No X, no Y, just Z." (A catchphrase the client really uses in this shape, like one recorded in `client/voice.md`, doesn't count against the limit.) | **1 per script** |
 | **Dramatic countdown** | "Not luck. Not talent. Just consistency." | 0 |
 | **List of three (tricolon)** | three adjectives, three examples, "who stops, who clicks, who buys" | **1 per paragraph, never in two paragraphs in a row.** More than three real items: name them all. Fewer: say it as a sentence. |
 | **Drumbeat fragments** | "Six thousand a week. Every week. No exceptions." | **2 short fragments in a row at most**, and not in every paragraph |

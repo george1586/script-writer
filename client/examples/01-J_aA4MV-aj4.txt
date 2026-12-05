@@ -1,0 +1,191 @@
+# How to Use Trybe: Full Walkthrough for Brands (2026)
+Channel: David Parrottino | Views: 3,279 | Uploaded: 2026-09-23 | Length: 21:59
+URL: https://youtu.be/J_aA4MV-aj4
+Picked because: #1 by views of the last 30 uploads
+Transcript source: auto captions (en-orig)
+Chapters: 0:00 How to use Trybe / 2:42 Why creative volume is your real bottleneck / 5:32 Trybe setup: connect Shopify + Meta and write the brief / 10:47 Trybe pricing and the creator commission model explained / 13:54 Creator leaderboards: how to find and scale your winners / 17:45 5 mistakes brands make in their first month on Trybe / 20:01 Recap + how to start free on Trybe
+---
+If you sell on Shopify, and you've watched TikTok Shop turn creators into an actual sales engine, and thought,
+"I wish this existed for Instagram." It does now, and it's called Tribe. Now, Tribe is essentially TikTok
+Shop, but for Instagram. And in the next 10 minutes, I'm going to walk you through the whole thing. What it
+is, how to set it up, what it actually costs, and how to how to launch whitelisted creator ads straight into
+Meta through the Tribe platform. And real quick, I do want to disclose right off the top, because you should
+weigh it against everything that I say, I am the head of paid media at Tribe. It is an awesome company and
+opportunity, and I see day-to-day the amount of brands that have life-changing performance because they invest
+in the program, and they scale it up the right way. So, there is a link in the description. It is my referral
+link. I do earn a bonus if your brand ends up scaling on the platform. So, I'm biased, obviously. Um, and >>
+[snorts] >> what I'm going to do is show you the real mechanics, the real pricing, including what the brands
+push back on, how it benefits them, and I want to let you decide for yourself. So, there's absolutely no
+pressure. I want to provide all the information for you. And if it is valuable, please click the link and sign
+up, and start scaling your creator program on Tribe. I've seen brands go from zero to 100,000, from 100,000 to
+a million, right? I see it every single day, the amount of volume going to Tribe creatives on the platform is
+insane, and I get a great deal of purpose and value from helping these brands that are already on the platform
+succeed by using Tribe more efficiently. So, if you're new here, my name is David Perretino. I've been in the
+e-commerce game for eight years. I run Meta ads for e-commerce brands. I've managed over $100 million on Meta
+and I look at real creator programs inside real ad accounts every single day. And if you're a brand owner
+trying to figure out where creator content fits in your paid media strategy, subscribe. I'm going to start
+putting more videos like this out in addition to the standard stuff that I have on my channel, but this is a
+revolutionary social selling social commerce is revolutionary. It's the new way. It's It's like a gold rush.
+And so, this is what I'm going to be talking about a lot moving forward. So, if this is content you do want to
+see, I'm going to put it out for free and then please subscribe so that you never miss out and hit the like
+button because it helps the channel. All right, so what's the problem? So, before the how-tos, I want to be
+clear about what the problem actually solves because it's not targeting. Meta will spend whatever budget you
+hand it. What it runs out of is fresh, unique, engaging creative. Creative volume is the bottleneck in 2026.
+And it has been for about 3 years now. So, a lot of brands go looking for UGC and every option has the same
+flaw. A UGC agency retainer, 3 to 8 grand a month flat whether the creative performs or not. One-off creator
+fees, a couple hundred a video, and the creator has zero skin in the game after they hit send. Or even worse,
+you try to do it yourself, DMs, spreadsheets, PayPal, and it eats up all your time. And underneath all of it,
+you can't tell which creator actually drove the sale. So, you can't double down on anything because you don't
+know what worked. And TikTok Shop finally solved this exact problem for TikTok. Creators get paid on
+performance, the incentives are fully aligned, and the thing went viral. But nobody had built that for
+Instagram. And I've been posting about this for the last year that Instagram needs to replicate this. They
+haven't, but the good news is Tribe has, and that's the gap that Tribe is built for. So, I want to dive into
+what Tribe actually is. Here's the model in three parts. Right? Creators join, you launch ads, and they earn
+on results. Number one, creators find your brand and join your creator program in one single tap. No cold
+outreach, no negotiating rates over DM. Number two, the submissions you approve get pushed to meta as
+whitelisted partnership ads, and brands are launching over >> [snorts] >> a hundred ads in a fewer than 10
+clicks, right? The amount of volume that some of these brands are launching, I just audited an account that
+was launching 6,000 ads per week in Tribe. And so, the amount of volume is absolutely insane on the platform,
+and you can do it at a at a scale like never before. And number three is the creator earns commission off the
+actual sales that those ads drive, paid automatically through Stripe. And And And it works in over 170 plus
+countries. So, TikTok >> [clears throat] >> Tribe's online for it's It's like TikTok TikTok Shop for UGC ads.
+And it honestly couldn't be a clearer way to think about it. The creator is a performance partner, not some
+vendor that you're renting. So, there are five steps that you need to get live, and let's go through all five.
+Step number one is to connect Shopify and meta. Step number one is the only technical part of this whole
+thing, and it takes about 10 minutes one time. Connect Shopify. That syncs your products, your orders, and
+your inventory. And that's the piece that lets your commission fire off real sales instead of you reconciling
+spreadsheets after spreadsheets at the end of each month. And then, connect your Meta ad account. This gives
+Tribe the pipe to launch whitelisted ads, read performance, and feed data back in, right? And then,
+attribution just turns on by itself. Server-side, last click, click all the way through to checkout, tied back
+to the exact creator and the exact submission. Worth knowing this because it changes the math. Standalone
+tools that only do attribution piece charge $500 a month and more. So, if you're already paying for a tracking
+tool, factor that in when you compare costs. Because for a lot of brands, that alone is close to a wash. I've
+been a big proponent of Tribe in the past, still am. I think it's great. But, if I had to choose one or the
+other, I would roll with Tribe. I would roll with a creator program that can track creator commissions because
+the tracking in Meta has gotten really good. But, when you're building out a creator program, you want to be
+able to tie it back to the specific creative. And I'll dive into incentives and stuff like that more. So, step
+number two is you have to write the brief. This is the highest leverage thing you will write on this platform.
+So, do not rush it because most brands do. Now, here's why it matters. Creators self-select into your brief. A
+vague brief gets you a vague content every single time. So, name the angle, not make a video about our
+product. That gets you nothing. Problem solution, 15 seconds, hook lands in the first 2 seconds, right? Give
+them some hooks, three to five hooks that are already working in your ad account, hand them over, show them
+the winners, right? The best brands that I see, they have the founder or their head of marketing or, you know,
+even one of the biggest brands on there, Haus, their founder is meeting with their top creatives every single
+week. And so, show your other creators the winners and have them iterate on it. And just continue that loop
+over and over and you'll be in a really, really solid spot. State the offer. Free shipping over 75, the bundle
+deal, whatever it is, you want them saying that on camera. And then, send them samples. Tribe has sample
+requests built-in. So, your product seeding without managing another email thread. And set the volume. Three
+videos, two angles each. Be that specific, right? Ambiguity is what kills submission quality. Spend an hour on
+this once and you'll use it for the entire year. Now, step number three is to approve and launch. This is the
+fun part. Submissions land in the review queue queue. You can approve, revise, or reject. Every single one of
+them gets auto-tagged by angle and persona, so you can actually see at a glance that you've got 12 unboxing
+videos and zero problem solution ones, for example. Then, you push the approved ones through to Meta as a
+partnership ads with whitelisting with one click. Now, here's why I care about this as a paid media guy. And
+this is the part I'd underline if you only remember one thing. A whitelisted ad runs from the creator's
+handle, not your brand page. Same video, but it doesn't read as an ad. It comes through very organically, so
+click rate goes up, right? Cost per acquisition goes down over time. And these creators love it because
+they're not actually posting on their own platform, right? They're not posting in their feed. These are ads
+ran through their profile to the ideal customer profile. And if you're new to this channel, I talk a lot about
+how much money and time and effort Meta has invested in making its ad recommendation platform the best in the
+world. It's invested over hundreds of billions of dollars to show people the exact ad, the exact product at
+the right time. And so, when you throw a creator program on like this and it's done well, you're essentially
+amplifying that. And Meta is the single best ad platform to this day, still. And with this type of strategy,
+it's even better. So, that's how the auction works, right? And so, on volume, the brands that are winning are
+launching 100 plus ads in under just 10 clicks. And a year ago, that would be a full afternoon of manual work
+in Ads Manager. And with the MCP and the improvements that we're making on the platform at Tribe, it's getting
+better and better every single day. I see it. The team is constantly iterating, constantly asking for
+feedback, making the product better and better for brands and for creators. Now, step number four, if you're a
+brand owner, you're probably wondering what does this cost? And that's what brands ask me a lot about the
+most, so I want to be precise. Tribe is free to start. And the platform fee is never more than 1 and 1/2%.
+Now, what changes is what it's charged on. If you pay creators on sales, 1 and 1/2% of attributed sales.
+That's either a percentage of GMV or a flat amount per order. If you'd rather pay on ad performance, it's 1
+and 1/4% of ad spend. So, most e-commerce brands I'd recommend paying creators on sales. You want to
+incentivize your creators to generate what you want, which is sales. And 1 and 1/2% is not a lot of money. And
+so, you also will be paying them retainers or a percent of revenue that they generate on commission. But, I
+see firsthand that the return on ad spend significantly outweighs that in majority of cases, right? So, don't
+think about it as an expense, think about it as improving your overall efficiency, reducing your account-wide
+CAC, and it just makes sense, right? It's coming from people who are excellent content creators who genuinely
+love your product and brand, right? And it's coming from them personally, not from a brand account. So, you're
+going to see an increase in conversion rate. Now, you can do smart contracts, right? You can do flat payments,
+so per mission fees, retainers, bonuses, 1 and 1/2% of the creator's earnings, right? So, it's never stacked.
+You pay one of those, not all three. You don't have seats, you don't have contracts, you don't have minimums.
+And I talked about it briefly, but here's what a smart contract looks like. The creator drives $3,000 in GMV.
+They earn a $250 smart retainer plus their commission, right? Paid out automatically. Nobody chases an
+invoice, nobody sends them a reminder, right? It's all done automatically. And you as the brand, you're
+technically not employing them as a contractor or an employee. Tribe does that, so you don't have to worry
+about that. Now, compare this whole structure to a $3,000 a month UGC retainer that bills you identically
+whether the creative works or flops. To me, it's a no-brainer. And that's how I structure all my client
+contracts, that's how I structure all my business contracts. I want performance-based only because a retainer
+is just it's so one-sided these days, and you want to set your brand up to be rewarded for good performance.
+It's the same thing with life, right? So, that's the actual the for this model. It's not that it's cheap. You
+actually want to be paying your creators as much money as possible. I've seen creators on the top brands at
+Tribe that make 50, 60, 70k a month and the brand owners are ecstatic to pay them that. The reason why is
+because they're great at making content, they genuinely love the brand, and they're bringing the brand more
+money than any other ad could give them, right? That's the reason that the brand is putting ads spend behind
+it is because it's profitable. And so, step number five is to read the leaderboard. This is the loop that
+compounds and is the reason to stand the platform past month one. So every single week you'll get a creator
+leaderboard. Not follower accounts, followers don't matter on Tribe, guys. Do not matter at all. You'll see
+what actually drove orders. You'll see a product leaderboard so you can see which SKU the creator content is
+moving. You'll see angle tags, right? So you know whether it's a problem solution video or unboxing or
+whatever the angle is, right? And then you can rebrief the winners. So, go to your top three creators, ask
+them for more of that, right? Host a weekly call with all your creators and iterate on best performers that
+you're seeing across the board with your business as well as other businesses, right? And here's the unlock
+that genuinely changed how I think about creator marketing. Once you can see orders per creative, the
+followers stop mattering. I've I've watched a creator with 2,000 followers outearn someone with 100,000
+followers, right? Because one is done correctly through Tribe, right? And the other one is still running ads
+and still doing whitelisting like the old days. So, with Tribe you stop paying for reach and you start paying
+for actual revenue. And if you want to go deeper into this specifically, I did a full deep dive on how to get
+started with UGC meta ads, and I'll link it below. Now, let me show you what this looks like when a brand
+actually runs it profitably. These are four Tribe published case studies. So, treat them as what's possible,
+not what's promised. These took a lot of hard work, right? It's simple, but it is hard work. Final Boss went
+from 300,000 to 2.1 million a month in meta attributed revenue, and dropped CAC from $35 to 20. In just 6
+months. Jude Skin, 50,000 to 2 and 1/2 million a month in D2C revenue in just 6 months. Kased, 150k to 1.4
+million a month in [snorts] revenue. 5 months. Sandcloud, added 40% total revenue in just 3 months. CaliAI,
+Cuts Clothing, Build Basics, Promix, Hoss, Primal Queen are all on the platform, too. One of the fastest
+growing, actually, it is the fastest growing athletic apparel brand, and they built their business on this
+exact same platform, and that's why Lucas and the team there started Tribe, right? They wanted to help other
+businesses succeed as well with this. So, you can take a business from zero to 60, 70 million in just a couple
+years with this right with this strategy and with proper execution. Now, like I said before, it's not
+guaranteed. It's It's It's simple, but it is hard, and it does take work, but if you're willing to commit to
+it and you're willing to do it right, the results that brands are seeing are absolutely incredible. Now, the
+brands that are winning got there because they feed a creator program consistently. Every single day, every
+single week, hosting calls, right? And they're cutting what doesn't sell. So, the platform removes all the
+admin, right? You don't have to worry about payouts, you don't have to worry about uh whitelisting
+permissions, you don't have to worry about emails, spreadsheets, right? It removes all the admin, but it does
+not remove the fundamental work. And so, if you're not going to write briefs, if you're not going to review
+submissions, you don't have a team in place, you're not willing to get on the calls with these creators,
+right? You're going to get the same result that you get before, which is nothing. And so, here's five ways
+that brands waste their first month. Number one is recruiting for follower count. Again, followers don't
+matter on Tribe. Orders per creative is the only number that matters here. Ignore any vanity metric. Number
+two is a one-line brief. We covered it. Make a video about our product gets you content that will not perform
+well in ads. Ad shot in poor lighting with low volume, right? With um a non-charismatic actor, right? Are not
+going to drive you sales, right? Number three, approving everything. Your queue is not a to-do list. Reject it
+freely it if it isn't rude and if it protects your ad account, right? So, a lot of times brands will just
+accept everything and launch everything, but [snorts] if a submission comes in and it's not on brand and it's
+not something that you think would genuinely drive revenue and represent your brand well, then reject it, have
+a conversation with that creator, make it better, continue to grow that relationship over time, and provide
+feedback, right? Number four is launching three ads and then just waiting. The whole point of this structure
+is volume, and if you don't have volume, then this isn't for you. If you're not willing to put in the work,
+reach out to multiple creators, then this isn't for you. Right? You don't need hundreds of creators. That's
+another misconception. You only need a few, but you need them to provide quality, and you need them to provide
+quantity. Right? So, mistake number five is playing is paying flat when you could pay on sales. I have brands
+that come to me and to us, a Tribe, and they say, you know, or brands that that are in conversation that want
+to explore Tribe, who at first don't understand the percent of revenue, right? They'd rather pay a fixed
+retainer. And that's just not the way to best use the platform. Again, you want to pay your your top creators,
+you want to reward them, because if it's set up correctly, then they're making you money, right? And so,
+that's really the exact alignment that you want. You want fully aligned incentives between the brand and the
+creator. And that's what TikTok Shop has done so well, and that's what Tribe has done so well for Instagram.
+So, big picture, Tribe is a creative engine, not a simple set-and-forget campaign. Brands that treat it like a
+one-off UGC get one-off results. Brands that feed it every single week with more tested creative than their
+competitor can produce in a single quarter, that's when it compounds, right? That's what you're actually
+buying. So, let's bring it all home. Connect Shopify and Meta, attribution turns on by itself, write a real
+brief, angle, hooks, offer, volume, approve submissions, push them to Meta through Tribe as whitelisted
+partnership ads, pay on sales because the fee is never more than 1 and 1/2%, and it's never stacked, right?
+And read the leaderboard weekly, then rebrief your creators. So, if this was useful for you, click the link in
+the bio, get started on Tribe. Do not wait any longer. We are on the brink of Q4 2026. Social commerce is not
+going anywhere, and Tribe is the best way to do that on Instagram right now. So, hopefully this was helpful.
+Again, I'm going to be making more videos on Tribe. If there's any other topics that you want me to make
+regarding Tribe, leave them in the comments. I will add them to the queue. And if you guys want me to look at
+your ad account directly, send me a DM on LinkedIn or X. I'd be more than happy to take a look, provide my
+recommendations, and see if it'd be a good fit to potentially work together. Thanks so much. I will see you
+guys on the next video.

@@ -1,0 +1,124 @@
+# Best Shopify Apps to Increase Sales in 2026 (Only 6 You Need)
+Channel: David Parrottino | Views: 396 | Uploaded: 2026-09-08 | Length: 14:01
+URL: https://youtu.be/R3VNP5WtElI
+Picked because: #3 by views of the last 30 uploads
+Transcript source: auto captions (en-orig)
+Chapters: 0:00 Best Shopify apps to increase sales — why your app stack drains profit / 2:42 The payback rule for picking Shopify apps that pay for themselves / 5:54 Post-purchase upsell apps that boost average order value on Shopify / 8:19 Shopify search and checkout trust (both free) / 10:31 Store speed cleanup and the Shopify app delete list / 12:15 Recap: your 6-slot Shopify app stack and next steps
+---
+You're paying for apps that are not making you money. Now, I've audited over 25 Shopify stores in the last few
+months, and the pattern is always the same. 30 something apps installed, 56, $700 a month going out the door,
+and the owner can't tell me which one is actually valuable and which one actually drove any meaningful
+revenue. So, here's what I'm going to do. I'm going to simplify this for you. I'm going to show you these six
+app slots that actually move the needle, that actually drive you revenue for an e-commerce store, which goes
+in each one, what it should cost, and the number that you should use to determine if it should stay. And I'll
+show you one step at the end that almost nobody does, which is why their stores keep getting slower even after
+they uninstall an app. And if you're new here, I'm David from Paritino Digital. I've been in the e-commerce
+game for eight years. I bootstrapped my own e-commerce brand and I work with some of the biggest e-commerce
+brands in the world and I use these exact same strategies in my ad accounts and in their businesses to help
+them achieve their results. And so if this is valuable to you, subscribe, like, leave a comment if there's
+anything that you want me to make content about. I try to make as much content about this kind of topic as
+possible so that you can learn for free. So, here's the problem. You have 24 apps. You can't name a single one
+that makes you money. You have a pop-up app and a second pop-up app that came with your theme. There's a page
+builder that you use one time to build a landing page that you don't run anymore. There's a currency converter
+even though you only ship and run ads domestically. And there's something with a trust badge in the name. Now,
+none of that's your fault. That's just what happens in e-commerce. You install one thing and over multiple
+years, nobody reviews the list and every store gets a little slower quarter after quarter. And as a as a
+result, your conversion rate starts to decline. You're running ads to your website that's slower. Your your
+conversion rate starts to decline. You end up having to spend more to acquire that next customer. Now, here's
+the part that actually costs you money. You're paying for Meta. You're paying Meta for traffic and every
+second that your store takes to load is a significant amount of percentage of people that you just lost. And
+so apps aren't the problem. Unmeasured, unused apps are the problem. Which brings me to this rule. This is the
+only rule that I use is that the monthly profit added has to be greater than the app fee plus the speed cost.
+It's very simple but often gets missed and you can only know if you install one at a time, right? And you give
+each app 30 days. So, a lot of brand owners make the mistake of installing a ton of apps and they don't
+understand which one caused their site to slow down. So, it's the same thing with any testing. You want to
+have enough data to be able to show if it makes a significant impact or not. And so, that's it. That's the
+framework. You have six slots. Okay? You have social proof. You have an average order value, upsell. You have
+email and SMS. Those are your retention apps. You have your search. You have your checkout trust. And you have
+your speed and delete, right? One app per job. Never two apps doing the same thing. And the free Shopify
+native option gets tried first every single time. And most stores that I clean up at 6 to 8 apps. They make
+more money than they did at 24 apps. Now, slot one is reviews. This is the first app that I install and the
+last one that I'd ever cut. Think about what happens when someone clicks your meta ad. They land on your
+product page and they ask one question. Has anybody else bought this thing? Social proof is the most important
+persuasion principle. Right? If you look at Robert Calini's persuasion principles, social proof is the single
+most important one. And they have to be genuine photos or they have to be genuine reviews. And if they're
+photos, even better. And if they're videos, even better. And so, it's very important that you have those. And
+a simple frame of reference is just to look at the Amazon product page and replicate how the best player in
+e-commerce optimizes their product pages, right? They probably have a lot of data on what works and what
+doesn't work. So, when you're shopping for a reviews app, four things matter. photo and video reviews, not
+just star ratings. Automatic email requests that fire after the product uh arrives, not after purchase. Star
+ratings showing on your collection pages, not just the product page. And a Google shopping and review feed
+included. So, judge me. Sorry, this is kind of cut off at the bottom here. Judge Me, Luke's, you know, Kendo
+all clear that bar and they have free tiers and so you're looking at maybe 40 bucks a month depending on your
+volume. So the number that I want you to hit is 50 reviews on your hero product before you put any real
+meaningful spend behind it. [snorts] I personally won't take on clients that don't have any reviews, that
+don't have significant uh or some sort of social proof. They don't have some sort of proven offer. That's not
+a knock on them, but in order to grow a brand, you have to do some hard stuff and you have to do the organic
+hard stuff at first. And so that's the move that almost nobody does, right? Slot number two is your post-
+purchase upsell. This is essentially free money. This fires after the card's charged, right? Which means it
+can't hurt your conversion rate. It can't raise your cap, and it doesn't add a single step at checkout. So
+basically there's no downside in adding this, right? And just so you can kind of know what to expect, you can
+expect about a 5 to 12% take rate, right? So an $8 to $25 added to your average order value with zero added
+spend. So on $100 AOD, that is. So pretty meaningful, right? And so there's three rules that make this work.
+Number one is you need to offer one thing, one single obvious add-on. The second you give people multiple
+choices, the take rate falls off a cliff. Number two is you need to discount it lightly. 15 20% is plenty.
+You've already paid to acquire this customer. You don't need any more margin to give away. Number three is to
+make it genuinely one click. No re-entering the card, right? Think about Amazon post purchase checkout. mimic
+that. They have a lot of data on what works, right? And so the apps that I recommend here are Reconvert,
+Zipify, OneClick Upsell, and Reby. All fine. $30 to $100 a month somewhere in there, right? And then slot
+number three is your email and SMS, your retention, right? So, Clavio is the gold standard here for
+e-commerce. You need to have at least your three welcome flows. And I actually use the Clavio uh email uh
+website, not the app, but you do want to have the app installed. And [snorts] so you want your welcome flow,
+you want your banner cart, and you want your post purchase at least. You want at least three emails on your
+welcome flow, three on your abandoned cart, and at least two post purchase email flows. Once you get going,
+you can also add in browse abandonment, etc. But to start, you just need these three. And you'll notice that A
+good rule of thumb is around 25 to 35% of your total revenue should be coming from email and SMS because when
+you're running ads, you're buying traffic. When you're running email, you own that list. And so, it's very
+important that your ads lead to email. And the goal of a brand should be to continue to grow the email list
+over time and continue to build a community around your product or service so that you can genuinely add
+value. and email is the best way to do that. Um, SMS is a little bit more expensive, but it does a great job
+of getting people back to the site. So, um, slot number four is your search, right? And this is where you need
+to think about who uses search on your store, right? They already know what they want. They typed it in. It's
+the highest intent traffic that you have and most stores lead them to a blank page. Shopify's own search and
+discovery app is free. It does synonyms, filters, and product boost natively. It doesn't add any third party
+script to your storefront, which would slow down your site. So, this is a 20-minute fix. Do it today. Pull
+your top 20 search terms out of Shopify analytics. Add a synonym for each term that return nothing. then boost
+your three best margin products in the results. So, obviously, the more traffic you have, the more searches
+you'll get. And so, if you're a smaller brand, probably don't have to worry about this as much, but if you're
+a bigger brand, start implementing this in your store. Number five is checkout trust. Most of this is free,
+right? So, start with your free shipping threshold because this is the thing you can go change in about 10
+minutes. Then take your current average order value and multiply it by $1.25. $68 AOV, set the threshold at
+$85, right? Close enough that people will reach for it far enough that it actually moves the number. And so
+your free shipping threshold is an AOV lever. And this is one of the biggest levers that I see brands,
+especially brands doing 10 to 30K a month in Shopify, just not optimizing for. And it's going to have a
+tremendous impact, especially when you start running ads to strategically try and increase your average order
+value. Right now, the key is to genuinely provide real value, right? You can't just say, "I want my three
+shipping threshold to be $500," and you're selling $100 pair of shoes, right? You need to be strategic with
+it. So, take your current AOV, multiply multiply it by 1.25, so get 25% higher and set it there and watch what
+happens. Right? Okay, this cost you absolutely nothing. And when you plug in this to your contribution margin
+calculator, which if you want it, comment contribution margin calculator. I'll send it to you for free. Um,
+but you can see the impact of it at scale. And so, it's very very valuable to have this and doesn't need any
+paid apps. Now, slot number six is the speed and delete list. And this is the one I teased at the start. So
+uninstalling an app doesn't always remove its code. You hit uninstall, you follow the steps, and the charge
+stops. You feel good about it. But the bad news is the script tag is still sitting in your Shopify theme. It's
+still loading on every single session and it's still costing you speed because you're paying for traffic on
+Meta, which makes your cap go up. So here's what you actually need to do after every uninstall. Duplicate your
+first theme. Always duplicate it first. Open theme.lqu liquid. Search for the app name and delete what's left
+behind. Then run your page feed after so you can see the difference. And here's the delete list. See how many
+of these that you can recognize. A second popup that already does what Claio does, right? Page builders that
+you don't use anymore. Currency converters if you're not running ads or sending traffic to another country.
+Trust badge abs apps and countdown timers. Anything you installed for a campaign that ended. anything at all
+that you can't tie back to revenue. Cut those first. Nothing on that list has ever made a client of mine
+money. Do this once a quarter. Set it as a recurring task and so your stack never drifts up to 24 apps. Now,
+here's some rookie mistakes. Number one, installing five apps in one week. Number two, paying for what Shopify
+gives for free without testing it. Number three, never uninstalling anything. And number four is judging an
+app in just seven days. Now, six apps that pay for themselves will always beat 24 apps that don't. So, social
+proof, average order value, email and SMS, search, checkout, trust, and speed. Six slots, free option first,
+one at a time, 30 days each. If you add nothing else this month, add the post-purchase upsell and comment app
+stack worksheet or AAPS below and I'll send you the entire audit checklist for free. And by the way, if you're
+still figuring out what to sell before worrying about apps, go watch my video on finding winning products on
+Shopify. That comes first. If you want me to look at your ad account directly, send me a DM on LinkedIn or X.
+I'd be more than happy to reach out and see if we'd be a good fit. You can also apply at paritinodigital.com
+and subscribe if you want more of this content. I'm here weekly, sometimes multiple videos throughout the week
+so that you can get educated and you can provide as much increase in value to your business as possible. So go
+out there and delete some apps the right way and optimize your Shopify store

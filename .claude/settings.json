@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.venv/Scripts/python tools/pull.py:*)",
+      "Bash(.venv/Scripts/python tools/month_search.py:*)",
+      "Bash(.venv/Scripts/python tools/gemini.py:*)",
+      "Bash(.venv/Scripts/python tools/check_quotes.py:*)",
+      "WebFetch"
+    ]
+  }
+}

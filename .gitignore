@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+videos/*/01-data/
+search results/
+.agy-work/
+tools/agy-last-run.log
+# holds your Notion API token: never commit or share it
+tools/notion_settings.txt
+
+# zipped hand-offs of a video folder (they include the ignored 01-data/)
+videos/*.zip

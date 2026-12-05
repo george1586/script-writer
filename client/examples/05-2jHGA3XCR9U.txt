@@ -1,0 +1,119 @@
+# How to Run Meta Ads With Claude: Connect the Meta Ads MCP (and What It Can’t Replace)
+Channel: David Parrottino | Views: 240 | Uploaded: 2026-11-11 | Length: 13:06
+URL: https://youtu.be/2jHGA3XCR9U
+Picked because: #5 by views of the last 30 uploads
+Transcript source: auto captions (en-orig)
+Chapters: 0:00 How to Run Meta Ads With Claude (Setup Overview) / 2:27 What the Meta Ads Connector Does (Connect and Set Guardrails) / 6:15 Build Campaigns With Claude, With Oversight / 8:03 Why You Still Need an Expert Managing Your Ad Dollars / 10:36 Common Mistakes and Key Takeaway / 12:51 Work With Me and the Free Claude Setup Checklist
+---
+So how do you run Meta Ads with Claude? You simply connect the Meta Ads MCP. It takes about two minutes. But
+here's what no tutorial wants to tell you. This will not replace the person managing your ad dollars. So I'll
+show you both. I'll show you how to set it up, how to connect it, and why you still need an expert. [snorts]
+And a quote that I like to use or an analogy that I like to use is would you rather see a doctor or would you
+rather see a doctor that properly uses the latest tools like AI, right? Do you trust yourself or do you want
+to trust an expert who has a unique experience and is also using the latest technology? My argument is that
+you should aim for the latter in every single part of your life. And real quick, if you're new here, I'm David
+Parrattino from Parrattino Digital. I've been in the marketing game for eight years. I've bootstrapped my own
+e-commerce brand to seven figures and I've managed over $100 million on Meta Ads. And I use these exact
+techniques and strategies in my client accounts. I'm using Claude in all my client accounts. And so I've seen
+brands go from a few thousand dollars or a few hundred dollars a month in Shopify revenue to over $100,000 a
+month using these exact same strategies. I've worked with multiple brands that started at just $25 a day and
+now are spending three, four, $5,000 per day profitably on Meta. [snorts] So if this video is useful, hit the
+like button, hit the subscribe button. There's a new Meta Ads video every single week, sometimes multiple per
+week. And I put it all out so that you can learn for free. Now I use Claude in every single one of my Meta ad
+accounts. And every single one of my brands that I work with is having a record year. And I'm not promising
+that's the result. This is a massive, you know, shift in the way growth marketing is done. Every business is
+different, but I do think this is the biggest shift in how work gets done and I want you to be on the right
+side of it. The reality is this is the single biggest opportunity in the history of digital marketing. You
+just have to do it correctly. So, what is it in plain English? Meta now offers an official connection that
+lets Claude read your ad account and if you allow it, make changes. The technical term for this is MCP. Think
+of it as a secure door between Claude and your Meta ad account. So, here's the order that I follow. Okay, you
+want to connect, you want to guard, you want to read and build. In most tutorials will just have you jump to
+number four. I would encourage you not to do that and there's reasons why which I want to get into. So, step
+number one, connect it. You're going to go to Claude connector settings. You're going to go You're going to go
+to add custom connector. You're going to paste Meta's official ads address. I'm going to link it in the
+description for you and you're going to connect. You're going to log in and you're going to pick only the ad
+accounts that you want. Right? Now, step number two is you want to guard it. You need to have some guard rails
+in place with AI. Um this is the step that a lot of tutorials skip and once you get familiar, right, you can
+reduce the restrictions as you go. Um the more and more familiar I get, right, I reduce the restrictions, but
+to start, you do want to have guard rails in place. So, start with just one ad account. Make sure you require
+your approval before it changes and check that new ads that are launched and new campaigns that are launched
+are paused because as good as these tools are, it's still real dollars and you are responsible for those
+dollars being spent. So, especially if you're managing client accounts, right, you need to be careful. Are you
+cleared to connect them, right? And if you're not sure, you shouldn't. Now, let me be honest, handing the
+software keys to your budget should make you cautious, right? And you should have that cautious instinct. Step
+number three is to read first. So your first prompts should be read, right? Read only. And don't allow to
+change anything. Ask it which campaign spent the most, what the return is, ask it to flag anything unusual,
+ask what anything ask whether anything is wrong with delivery, right? These are all things that I implement in
+my agency for my clients. And here's the one thing that I care about the most. You want to make sure they're
+using it strategically, right? And you're not just giving it, you know, generic advice and trying to have it
+optimized based on that, right? And so because the reality is with these AI tools, like they're they're a bit
+delusional in the sense that if they don't know, they'll hallucinate, right? They'll seem really confident in
+their answer. But having an expert, having somebody with experience who's able to say, hey, this is, you know,
+this is this isn't right, you know, this is AI slop essentially, is is super important. And I think that a lot
+of people are confused about this, right? They're they're confused about how to handle AI in their business in
+their life, right? And you don't want to make the mistake of just, you know, thinking that whatever it gives
+you is is the best, right? Because it works on averages. And if you just ask it for advice, you're going to
+get an average answer, right? So the context that you use it is super important. And, you know, with with my
+agency, I have a shared knowledge loop between all the ad accounts. I have, you know, a loop between all my
+knowledge essentially, my brain, right? My experience. And it's all working together and it's all continuously
+getting better over time. So if you were to just ask it for ad account advice, you know, yourself, you
+wouldn't have all the useful context that somebody like myself or an agency or somebody with, you know, a lot
+of experience buying ads would have. So just be mindful of that because you know, what's right for your
+business might not be right for another business. And so step four is to build with your eyes open. Now, I use
+this in all my accounts, right? At the start, I didn't start here. I started with read-only, but now I'm using
+it to actually build my campaigns. So, gone are the days of the button clicking, right? You can actually have
+it build your campaigns. And it can edit what's there. It can edit your budget. It can edit your name, like
+your naming conventions, your targeting. It's fast. It's an amazing tool. I personally love it because I don't
+like building. You know, it's tedious work and you know, the the key is the strategy and the execution, right?
+So, the building part is now able to be automated, which is which is fantastic. Um now like I said, it's
+genuinely useful and I use it every single day. Now, fast is not the same as correct. And anybody who's played
+around with AI has probably made some mistakes, right? I think speed is important, but so is quality,
+especially when it comes to your marketing and representing your brand. So, this makes the strategy even more
+important, right? Who decides what to build, what offer, what customer, what's the target for your business,
+right? How do the ads play into your business as a whole? That's the part that AI just can't do for you in
+itself and that's where brands win or lose. So, the reality is you still need an expert. And so, let's talk
+about why this great technology doesn't replace a person. Go into Claude, ask it how do you run meta ads, and
+you're going to get the average answer. You're going to get an average answer to an average prompt because
+everyone's typing that exact same prompt and so, they're getting the same plan. I call it the sea of sameness,
+right? So, go back to the doctor, if you will. You can ask a chatbot about a symptom. Or you can go see a
+doctor who's seen your case before and has the best tools, right? It's the same technology, very different
+result. And a quote that I like to use or kind of my mindset is that in ad your ad spend, especially if you're
+an e-commerce brand, is [snorts] typically the single biggest line item in your business, mostly typically
+it's meta ads as well, outside of cost of goods. And sometimes cost of goods is even higher. But that's why I
+think this technology makes it even more important that the person managing it is somebody who can add a
+disproportionate amount of delta, right? Who can add that increase in return on ad spend. And AI is great, but
+it only makes people better at what they're already good at. So anybody who has a skill, it only amplifies it
+when they use it correctly, right? It doesn't replace them. It actually makes them even more valuable. So if
+you're average, right? You're going to get a faster average, for example. If you're an average media buyer, AI
+is just going to make you faster, but you're still average. If you're an excellent growth marketer and media
+buyer, right? The right technology, the right tools is only going to amplify you. So look, if you're a
+business, you have wholesale, you have, you know, you have all your stuff in, you know, Amazon, all your
+inventory's in AI, right? You still have a human who's making those decisions, right? So if you have somebody
+managing your ads, you should be asking them, how are you using AI, right? Anybody who you contract with with
+your business, you should have the conversation and have a really clear, transparent conversation about how
+they're using AI, right? And if they're not, you should tell them to get started, right? Because if they won't
+do it, the reality is their competitors will, and ultimately the cost of service is going to come down. And so
+it only goes one direction over time, right? Now, three mistakes that I see commonly. Number one is letting
+Claude change things without approval, especially at the start. Again, I let it approve everything pretty
+much, but I don't start there, right? So over time, the more comfortable you get, you can switch, but at the
+start, don't let it change stuff without your approval at the start. Number two is running a meta ad strategy
+as written, right? Just going for AI slop advice, giving it no context, and asking for a meta ad strategy,
+right? If it's the same plan everyone else has got, you're not competing. You're essentially just the same.
+You're in You're in the sea of sameness, right? And then the third one, do you know what would happen if the
+connection made a change that you didn't catch? Right? So you need to You need to manage It It's a different
+way of thinking. Like you're managing the task. You're managing Claude. You're managing AI versus managing the
+ad account. So it's a new way of working. It's super exciting, but it's very important to do it the right way.
+And you know, here's a line to remember. And I said this before. AI only makes people better at what they were
+already good at. So here's your takeaway. Connect it, guard it, read first, and then build. And remember, this
+makes the right expert better. It doesn't replace one. Now, every business is different, so use this as a
+framework. But meta ads can be a very profitable channel for your business. It's important to have it done
+correctly. And so I work with any brand that I can see that has potential, and I work with brands that want to
+test Facebook and Instagram ads, um ideally for Shopify stores, right? And you can start at just $25 per day.
+So, if you're watching this and you want to give it a shot and you want me to take a look at your ad account
+and implement this for you in your business, I do work with a select few clients. So, send me a DM on LinkedIn
+or X. I'd be more than happy to take a look and see if we'd be a good fit. Or you can head to my website,
+paratinodigital.com, fill out a form, and we'll see if we'll be a good fit to work together. I'll leave that
+link for you in the description below. And for my free Claude and Meta Ads setup setup and checklist safety
+checklist, comment Claude setup and I'll send it your way. And one last time, it takes about 2 minutes to
+connect, but you want to make sure that you have the right person behind it. And if this was valuable, hit the
+like button, hit the subscribe button, and I will see you on the next one. Thanks for watching.

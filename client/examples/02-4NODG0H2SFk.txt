@@ -1,0 +1,147 @@
+# How to Target the Right Audience on Facebook Ads (2026 Guide)
+Channel: David Parrottino | Views: 437 | Uploaded: 2026-09-19 | Length: 17:14
+URL: https://youtu.be/4NODG0H2SFk
+Picked because: #2 by views of the last 30 uploads
+Transcript source: auto captions (en-orig)
+Chapters: 0:00 Why your Facebook ad targeting isn't working / 3:35 Broad targeting setup for Facebook ads (copy this) / 9:55 Conversions API + Event Match Quality for better targeting / 12:38 Facebook ads exclusions — the step nobody does / 14:37 Facebook ads targeting mistakes to avoid
+---
+If you're sitting in Meta Ads Manager right now, scrolling through interest after interest, looking for some
+magical combination that finally makes Facebook work, just stop. That is not where the money is anymore. And
+it hasn't been that way for about 3 years. So, in the next 10 minutes, I'm going to show you exactly how
+targeting actually works on Meta in 2026 and the five levers who sees your ads. And there's one at the end
+that takes about 10 minutes, costs you nothing, and it's something that almost nobody does. I've seen just
+this one thing pull cost per purchase down 15, 20, 25% in accounts where literally nothing else has changed.
+And real quick, if you're new here, I'm David from Pertino Digital. I've been in the e-commerce game for 8
+years. I bootstrapped my own e-commerce brand to over seven figures and I run ads for some of the biggest
+names in e-commerce. I've spent over $100 million on the platform and I run this exact same playbook for
+e-commerce ad accounts every single day. So, this isn't theory. This is exactly what I'd set up in your
+account if you handed me the login this afternoon. So, if that's useful for you, hit the subscribe button, hit
+the like button. I put videos like this out every single week, sometimes multiple per week. So, make sure that
+you never miss out. And if there's any video that you want me to make, leave it in the comments and I'll be
+sure to do that. Okay. So, let's start with the problem. The problem is that you're still targeting like it's
+2019. And here's what I see in almost every account that I take over that has issues. Right? There's 12
+interest stacks into one ad set, right? There's $50 a day spread across six different ad sets. Audiences are
+so small that they never get out of learning phase. And retargeting is quietly eating half the budget. Now,
+look, this is not your fault. This is exactly how everybody was taught to run Facebook ads. And honestly, for
+a while, it genuinely worked. In 2018, you could handpick an interest and just print money. You could give
+Meta a dollar and you get back $3, $4. Just using interest targeting. But Meta's system has fundamentally
+changed underneath us. And most people and most brands never got the memo. Now, here's the number that
+actually matters. The platform needs roughly 50 conversions per ad set per week to learn properly. 50. So,
+when you slice $50 across six different ad sets with all the different interest targeting, right? No single ad
+set ever even gets close to getting out of learning phase. And as a result, you end up spending way more money
+than you need to on Meta and it tends to be not profitable. So, that's the actual reason that your ads feel
+random. You have a great week, a terrible week, great week. You don't have a predictable system in place in
+order to use the platform properly. It's not the algorithm being moody. It's not that you ever gave it enough
+signal to learn anything. So, here's where we're going. There's five levers. Number one is you need to go
+broad on purpose. And broad fun- fundamentally means letting Meta cook, right? Giving Meta all the information
+that you give it, all the inputs that you give it, and letting Meta, the trillion-dollar company that has
+invested hundreds of billions of dollars into its AI recommendation system to serve the best ads, the most
+quality ads to the right people at the right time, letting it work. And so, go broad on purpose. Number two,
+understand that your creative is the targeting. I'll get into that a little bit more. Number three is feed the
+algorithm clean data. Number four is to build three retargeting pools, not 15. And number five is to add
+proper exclusions. And this is one that almost nobody does. And majority of brands don't have a repeatable,
+sustainable testing and scaling system. So, do these five things in order because lever five does nothing for
+you if the first two are broken. So, I want to talk about going broad first. Go broad and do it on purpose. I
+talked about a little bit before, but here's the mental shift that I want you guys to think about. Meta's
+targeting doesn't really live in the ad set anymore. It lives in the delivery system. And that system is
+genuinely good at finding buyers or whatever it is that you're optimizing for if you give it room and volume
+to work with. So, here's the setup that I would run tomorrow morning. One campaign, one ad set, five creatives
+in it. For targeting, just your country. For demographics, age 18 to 65 plus. Your language, and that's the
+whole thing. Advantage plus audience on. No interest suggestions bolted on top. $50 to $100 a day so that that
+one ad set can actually reach 50 conversions in a week. And then, this is the part that most people can't do.
+And I see it all the time and it costs brands so much money is to leave it on. Leave it al- leave it alone.
+Don't touch it for 5 to 7 days. I genuinely challenge you to leave it on for 7 days and not touch it. Most
+people can't do that. Most people see you know, poor performance in early days and turn that off or turn the
+campaign off. Turn the ad set off. And as a result, you're not letting Meta do its magic. And it's a trillion-
+dollar company for a reason. You have to understand to treat it as a business partner. And you have to
+understand that Meta wants you to succeed. And when you launch an ad, the most standard attribution setting is
+a 7-day attribution window. Right? So, Meta does a really good job of optimizing for what you want. And if you
+give it a 7-day attribution window, you need to give it 7 days to be able to judge it. Right? And most brands,
+especially early brands, brands that are in, you know, the 10 to 30k a month on Shopify range, watch it way
+too closely and make decisions that end up costing them. So, two numbers to hold on to. Right? You want an
+audience that's a big enough size. You want at least 2 million people. Right? So, that's why we go broad. If
+you're sitting under 500,000, you're handcuffing the algorithm before it even started. And 7 days before you
+touch anything, I mean anything. I know, it feels like you could be flying blind. And I know, if you're a
+small if you're a small business, you're bootstrapped, right? Every dollar is important. But, if you want to
+use Meta to the to the best of its ability, you have to work with it. And you have to let the delivery system
+that watches billions of purchase signals every single day do its job. And lever number two is that your
+creative is the targeting. This is very obvious to most people, most businesses at this point, but it's still
+often missed, especially for brands at the early stages. So, especially when you when you go broad, your
+creative is the targeting. Right? Meta can read your creative, it can read your copy, your headlines, your
+videos, your landing page, right? And it knows the best people to show that ad to. It knows who stops
+scrolling, it knows who watches, it knows who clicks, who buys, and it knows who to show the next batch of
+impressions to based on all that data. Right? So, that's why we go broad. The ad does the qualifying, right?
+Which means three things. First, you want to name the person in the first 2 seconds of your ad, right? For
+example, if you get knee pain after 40, right? If you're a bride shopping on a budget, that one line does more
+targeting than any interest stack or any hack at the ad set level ever did. Second, you want to show the
+problem, and you want to agitate the problem before you introduce yourself as the hero or the guide, right?
+So, you want a hook rate, and that's a custom metric in the ad account that you can make that's 3-second video
+views divided by your impressions. You want that north of 25% The best ad accounts that I see have this at 40
+45%, right? And they're constantly iterating, constantly iterating on the best performing videos, and trying
+to get the hook rate up as much as possible, and then optimizing, you know, further down the funnel after
+that. So, if you're under 25%, that's a bad ad, and it's not earning the attention of the right people,
+essentially. And third, you want to run three to five genuinely different angles. Not five edits of the same
+video with different music or different text on the screen, right? Five different reasons that a human being
+would buy this thing. Now, interest tell meta who to show it to. Creative tells meta who it's for. And in
+2026, the second one wins every single time. And lever number three is you want to feed it clean data. All
+right? So, you need to go into your events manager, open your data set, click your purchase event, look at the
+event match quality score. If it's a zero, then you obviously have work to do. If it's a 10, then you're
+optimized, right? You want a seven or better, right? And if you're sitting under a six, then you need to go in
+and you need you need to figure out what you need to do to get your data fixed, right? You need your tracking
+fixed. And so, there's four things that I I I look at in this in a for almost every account. Number one is you
+need the conversions API actually live server side. Not just the browser pixel, right? Server side. And I did
+a video on this. You go to my channel and watch this. I'm talking all about the importance of tracking and the
+conversions API. Number two is you need to make sure customer information is genuinely being passed. You want
+your email, phone number, name, city, IP. Number three is you want to turn on deduplication. Number four is
+you want one data set for one store. Not three pixels from old agencies fighting for each other, right? So,
+this is exactly what I do when I take on a a brand as a client is before I run any ads, I make sure that the
+tracking's correct. And I make sure that, you know, we have a scoreboard, right? And the scoreboard's
+accurate. Lever number four, retargeting. This varies business to business. You know, a lot of ad accounts
+that I audit have tons of different remarketing pools, right? And so, these are the three that I recommend.
+Actually, the broad targeting is so good if you set it up with the right structure that a lot of the ad
+accounts that I run now actually don't do any retargeting. Um and Meta does a good job when you run broad with
+the right setup, knowing who to show top of funnel to, knowing who to show bottom of funnel to. So, but I do
+set up audiences and I have 180-day site visitors, 30-day added carts, and 365-day purchases, right? So,
+typically, if I were advising a business that had a genuine reason for remarketing, I do never I never want
+the split to be any higher than 20%, right? The role of Meta in a business is to grow top of funnel. And you
+need to rely on your email, your organic, right? Your retention, to be able to get people back to your site,
+right? And the role of Meta when done right at scale and in the way you grow a business is through cold
+acquisition, right? Getting new people introduced to your business. And lever number five, this is the one
+that I talked about at the start and it's boring, which is why almost no brand does it, especially in the
+early phase. Exclusions. This is what happens without them, especially new accounts, right? Somebody buys and
+you have a good couple months, right? And then all of a sudden your ad account starts to underperform. And the
+reason why your ad account underperforms, most likely, is you don't have proper exclusions. And once you
+acquire a customer and especially in your prospecting campaigns, your testing campaigns, you want to exclude
+that customer from seeing for future ads, Right? And the reason why you want to do that is because Meta is so
+good at showing ads to the right people at the right time only if you're experienced enough as a media buyer,
+as a marketer to know that you need to exclude them from your prospecting moving forward. So, you don't want
+to show ads to the same people who've already bought, right? Even though they're likely to buy again, you
+still want to set your ad account up structurally for scale. So, here's the fix. On every prospecting ad set,
+you want to exclude your purchases, right? Whether it's last 30 days or lifetime, it depends on the brand,
+right? You want to exclude your customers. On your retargeting ad sets, you want to exclude your your
+customers in the last 30 days, right? So, if you have a retention campaign, which some of my clients do, I
+exclude purchases in the last 30 days, but I want to I want the other purchases, right? Think about
+supplements, skin care, any replenishment business, you need to set the account up so that as you scale it, it
+scales with you. So, that's it. That's the whole thing. 10 minutes, one time. And like I said at the top, I've
+seen this alone drop CAC 15 to 25% in ad accounts when nothing else has changed. It's not clever, but it
+works. And you stop paying for people that you already own. So, before I wrap things up, here's four mistakes
+that I see constantly. Number one is editing the ad set while it's still in learning. This is the most common
+mistake that I see. Number two is stacking look-alikes on top of interests, right? Just let Meta go broad.
+Number three is building a look-alike off of 40 person list. This is the dumbest thing to do. Don't do this.
+Number four is judging a day two cost per result or cost per purchase goal, right? Give it the full 7-day
+attribution windows attribution window and then decide. So, let's bring it home. You're not picking the
+audience anymore. You're training a system to go find it for you. A system that is worth over a trillion
+dollars, right? And it learns exactly three things. Budget concentrated enough to produce signal, data clean
+enough to be delivered, and creative that clearly says who this product or service is for. That's the whole
+game now. Go broad, one ad set, especially at the start. As you scale, you'll need multiple ad sets and an
+experienced media buyer knows how to do that. You want three to five creative angles, and you want to name the
+buyer out loud. Your event match quality should be at seven or better. You want to set up the prop- the proper
+retargeting retargeting pools for retention, and you need exclusions on every single ad set. Do these five
+things, and I promise your ad account will stop feeling random. All right. So, here's what I want you to do
+now. Comment the word audience below this video, and I'll send you my free Facebook Ads Audience Targeting
+Cheat Sheet. It's one page, no fluff. It's the exact broad setup that you can copy into Ads Manager today. So,
+just comment audience, and I'll get that to you. And if you want me to actually look inside your ad account
+and tell you straight up what's costing you money, head over to my website, paratinodigital.com, and fill out
+an application and see if we'd be a good fit to work together. Or, you can send me a DM on LinkedIn or X, and
+I'd be happy to connect. All right. Thanks so much, guys. Again, I I put videos like this out for free so that
+you guys can learn. So, if this was valuable, hit the subscribe button, and I'll see you on the next one.

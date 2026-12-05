@@ -75,7 +75,7 @@ It asks which video the search is for and saves into that video's `01-data/this-
 - **YouTube errors in pull.py:** update yt-dlp, since YouTube changes often: `.venv/Scripts/python -m pip install -U yt-dlp`. If YouTube asks you to sign in, add `--cookies-from-browser firefox`.
 - **Gemini not signed in, or out of quota:** run `agy usage` (quota refreshes every five hours, with a weekly cap), or sign in again as in setup step 1. Every Gemini step falls back to Claude, and the file's first line records which model wrote it. The raw output of the last Gemini run is in `tools/agy-last-run.log`.
 - **Don't put project files in `.agy-work/`.** It's Gemini's workspace; `tools/gemini.py` writes its input there.
-- **Rebuild the Python environment:** `python -m venv .venv` then `.venv/Scripts/python -m pip install yt-dlp youtube-transcript-api requests certifi pypdf`.
+- **Rebuild the Python environment:** `python -m venv .venv` then `.venv/Scripts/python -m pip install -r requirements.txt`.
 - **`/sources` skips pages:** `tools/gemini.py --web` prints `ok` or `skip` for every page. Pages that need JavaScript are read in a headless Chrome or Edge (set `CHROME_PATH` if yours is elsewhere); PDFs need `pypdf` (see above); sites that refuse bots (HTTP 403) stay skipped on purpose.
 
 ## Credits
